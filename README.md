@@ -10,5 +10,5 @@
 ### 🛠️ 常用技术栈
 `SIP` · `RTP / RTCP` · `OpenSIPS` · `rtpengine` · `Linux` · `Rust` · `Python` · `Shell`
 
-### 📌 近期折腾
-- **sipmon**：面向抓包机与镜像口的 SIP/RTP 实时分析工具，结合 `sngrep` 风格极简交互界面与双向链路丢包 / 5 秒 MOS 追踪，支持带 RTP 的 `.pcap` 抓包导出。
+### 📌 开源项目
+- **[mosgrep](https://github.com/kayNdragon/mosgrep)** — `sngrep` 风格的 SIP/RTP 实时分析工具，支持时序图内交互式 RTP、双向链路丢包 / 5 秒 MOS 追踪与带 RTP 的 `.pcap` 抓包导出。
